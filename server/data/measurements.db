@@ -1,0 +1,4 @@
+{"_id":"a46e3b42-177a-4190-b417-fe039fe9f433","spotId":"4de97bb8-fd3e-477a-a0d6-dc7ded12e4f7","avgDb":77.3,"peakDb":87,"level":1,"rating":0,"note":"","durationSec":15,"profile":[53,79,78,67,80,75,73,79,77,82,79,77,72,74,77],"lat":48.211598,"lng":16.313144,"createdAt":"2026-12-04T08:44:48.392Z"}
+{"_id":"b48c30bc-0317-4747-a07d-e699e7e04ae5","spotId":"68a4736c-e24a-4edc-8d96-5b388e2e134a","avgDb":68.4,"peakDb":82.7,"level":1,"rating":5,"note":"Sehr haarig","durationSec":15,"profile":[60,62,62,62,73,74,66,56,59,58,59,73,74,62,58],"lat":48.211631,"lng":16.312118,"createdAt":"2026-12-03T11:06:23.786Z"}
+{"_id":"c780870b-77d7-4727-bfd1-1b07ee512512","spotId":"68a4736c-e24a-4edc-8d96-5b388e2e134a","avgDb":55.9,"peakDb":69.2,"level":2,"rating":5,"note":"","durationSec":15,"profile":[56,53,56,54,51,52,59,52,53,55,54,55,54,62,56],"lat":48.211628,"lng":16.312122,"createdAt":"2026-12-03T11:06:59.460Z"}
+{"$$indexCreated":{"fieldName":"spotId","unique":false,"sparse":false}}

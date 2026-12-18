@@ -1,0 +1,10 @@
+{"_id":"71505157-33b4-4e0f-a420-56c006731de8","name":"Stadtbibliothek mx918222","category":"cafe","lat":null,"lng":null,"note":"WLAN gut","favorite":false,"photo":null,"createdAt":"2026-12-04T13:41:21.702Z","updatedAt":"2026-12-04T13:41:21.702Z"}
+{"_id":"71505157-33b4-4e0f-a420-56c006731de8","name":"Stadtbibliothek mx918222 (2. Stock)","category":"cafe","lat":null,"lng":null,"note":"WLAN gut","favorite":false,"photo":null,"createdAt":"2026-12-04T13:41:21.702Z","updatedAt":"2026-12-04T13:41:24.434Z"}
+{"$$deleted":true,"_id":"71505157-33b4-4e0f-a420-56c006731de8"}
+{"_id":"87dae65b-05bf-4315-ba80-03ece86322f7","name":"Café Ruhe mx9188wr","category":"cafe","lat":null,"lng":null,"note":"","favorite":false,"photo":null,"createdAt":"2026-12-04T13:41:30.052Z","updatedAt":"2026-12-04T13:41:30.053Z"}
+{"_id":"87dae65b-05bf-4315-ba80-03ece86322f7","name":"Café Ruhe mx9188wr","category":"cafe","lat":48.2082,"lng":16.3738,"note":"","favorite":false,"photo":null,"createdAt":"2026-12-04T13:41:30.052Z","updatedAt":"2026-12-04T13:41:38.252Z"}
+{"_id":"836a9323-3d7a-4eae-b291-d96e1af9eda8","name":"Bibliothek lang mx918ke3","category":"cafe","lat":null,"lng":null,"note":"","favorite":false,"photo":null,"createdAt":"2026-12-04T13:41:45.449Z","updatedAt":"2026-12-04T13:41:45.449Z"}
+{"_id":"836a9323-3d7a-4eae-b291-d96e1af9eda8","name":"Bibliothek lang mx918ke3","category":"cafe","lat":48.2082,"lng":16.3738,"note":"","favorite":false,"photo":null,"createdAt":"2026-12-04T13:41:45.449Z","updatedAt":"2026-12-04T13:41:51.104Z"}
+{"_id":"f2a1bd6c-cd1f-44aa-ad6a-6da50586536e","name":"Online-Ort mx918wmo","category":"cafe","lat":null,"lng":null,"note":"","favorite":false,"photo":null,"createdAt":"2026-12-04T13:42:01.147Z","updatedAt":"2026-12-04T13:42:01.147Z"}
+{"_id":"3c61b0cc-18db-4ec2-9621-33a775560730","name":"Offline-Ort mx918wmo","category":"cafe","lat":null,"lng":null,"note":"","favorite":false,"photo":null,"createdAt":"2026-12-04T13:42:02.463Z","updatedAt":"2026-12-04T13:42:02.464Z"}
+{"$$deleted":true,"_id":"f2a1bd6c-cd1f-44aa-ad6a-6da50586536e"}

@@ -1,0 +1,18 @@
+﻿// QuietSpot Farbschema
+// Salbeigrün · gebrochenes Weiß · Schiefergrau · Nachtblau (Dark Mode)
+
+$primary   : #4F7A58; // Salbeigrün (dunkel, AA-Kontrast mit weißer Schrift)
+$secondary : #8DAA91; // Salbeigrün hell
+$accent    : #9A6332; // warmes Holz / Morgenlicht (AA-Kontrast mit weißer Schrift)
+
+$dark      : #14213D; // Nachtblau
+$dark-page : #0E1830;
+
+$positive  : #4F7A58;
+$negative  : #B4534F;
+$info      : #4A6C8C;
+$warning   : #B8892F;
+
+$typography-font-family: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+$generic-border-radius: 12px;
+$button-border-radius: 12px;

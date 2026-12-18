@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  QuietSpot Logo – Arbeitsdatei (editierbar, z. B. in Inkscape, Figma oder einem Texteditor)
+
+  Idee: Ein weiches "Q" (Quiet) aus einem Ring, in dessen Mitte ein Punkt sitzt (Spot = Ort).
+        Der schwache äußere Bogen steht für eine abklingende, leise Schallwelle.
+
+  Farben (Farbschema der App):
+    Salbeigrün       #4F7A58   (Hintergrund)
+    Salbeigrün hell  #8DAA91   (Schallwelle)
+    gebrochenes Weiß #F6F4EE   (Zeichen)
+
+  Ebenen (ids): background · wave · ring · tail · spot
+  Aus dieser Datei erzeugt "npm run icons" alle PNG-Icons (scripts/generate-icons.js).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>QuietSpot</title>
+
+  <!-- Hintergrund: abgerundetes Quadrat -->
+  <rect id="background" x="0" y="0" width="512" height="512" rx="116" fill="#4F7A58"/>
+
+  <!-- Leise Schallwelle (oben links, abklingend) -->
+  <path id="wave" d="M 96 236 A 160 160 0 0 1 236 96"
+        fill="none" stroke="#8DAA91" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Q-Ring -->
+  <circle id="ring" cx="250" cy="250" r="112" fill="none" stroke="#F6F4EE" stroke-width="38"/>
+
+  <!-- Q-Schwanz -->
+  <path id="tail" d="M 333 333 L 398 398"
+        fill="none" stroke="#F6F4EE" stroke-width="38" stroke-linecap="round"/>
+
+  <!-- Spot (der Lernort) -->
+  <circle id="spot" cx="250" cy="250" r="36" fill="#F6F4EE"/>
+</svg>
